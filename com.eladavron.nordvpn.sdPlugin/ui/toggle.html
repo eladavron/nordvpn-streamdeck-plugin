@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="en">
+    <title>NordVPN Connect / Disconnect Settings</title>
+    <meta charset="utf-8" />
+    <script src="sdpi-components.js"></script>
+</head>
+
+<body>
+    <sdpi-item label="Connect to">
+        <sdpi-select setting="country" datasource="getCountries" loading="Loading countries..." default="" hot-reload>
+        </sdpi-select>
+    </sdpi-item>
+
+    <sdpi-item label="City">
+        <sdpi-select setting="city" datasource="getCities" loading="Loading cities..." default="" hot-reload>
+        </sdpi-select>
+    </sdpi-item>
+
+    <sdpi-item label="Show on key">
+        <sdpi-select setting="titleFormat" default="city-country">
+            <option value="city-country">City &amp; country</option>
+            <option value="city-code">City &amp; country code</option>
+            <option value="country">Country</option>
+            <option value="city">City</option>
+            <option value="code">Country code</option>
+            <option value="none">Nothing</option>
+        </sdpi-select>
+    </sdpi-item>
+
+    <sdpi-item label="NordVPN path">
+        <sdpi-textfield setting="nordvpnPath" global placeholder="Auto-detect (Program Files)"></sdpi-textfield>
+    </sdpi-item>
+</body>
+
+</html>

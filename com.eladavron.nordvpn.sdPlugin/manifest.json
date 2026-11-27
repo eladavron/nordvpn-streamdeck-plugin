@@ -1,0 +1,75 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "NordVPN Commander",
+	"Version": "1.0.0.0",
+	"Author": "Elad Avron",
+	"UUID": "com.eladavron.nordvpn",
+	"URL": "https://github.com/eladavron/nordvpn-streamdeck-plugin",
+	"Category": "NordVPN Commander",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Control NordVPN from Stream Deck: toggle the connection, see which country/city you're connected to, and jump to preset locations.",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Actions": [
+		{
+			"Name": "Connect / Disconnect",
+			"UUID": "com.eladavron.nordvpn.toggle",
+			"Icon": "imgs/actions/toggle-icon",
+			"Tooltip": "Connects to NordVPN when disconnected and disconnects when connected. Shows the current country/city while connected.",
+			"PropertyInspectorPath": "ui/toggle.html",
+			"DisableAutomaticStates": true,
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Name": "Disconnected",
+					"Image": "imgs/actions/toggle-off",
+					"TitleAlignment": "bottom"
+				},
+				{
+					"Name": "Connected",
+					"Image": "imgs/actions/toggle-on",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Connect to Location",
+			"UUID": "com.eladavron.nordvpn.preset",
+			"Icon": "imgs/actions/preset-icon",
+			"Tooltip": "Connects to a preset country or city. Highlighted while connected to that location.",
+			"PropertyInspectorPath": "ui/preset.html",
+			"DisableAutomaticStates": true,
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Name": "Not connected here",
+					"Image": "imgs/actions/preset-off",
+					"TitleAlignment": "bottom"
+				},
+				{
+					"Name": "Connected here",
+					"Image": "imgs/actions/preset-on",
+					"TitleAlignment": "bottom"
+				}
+			]
+		}
+	],
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24",
+		"Debug": "enabled"
+	}
+}
