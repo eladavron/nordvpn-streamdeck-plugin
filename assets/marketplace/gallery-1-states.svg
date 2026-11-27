@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="960" viewBox="0 0 1920 960">
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1430"/><stop offset="1" stop-color="#132c66"/></linearGradient>
+		<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4687ff" stop-opacity="0.3"/><stop offset="1" stop-color="#4687ff" stop-opacity="0"/></radialGradient>
+	</defs>
+	<rect width="1920" height="960" fill="url(#bg)"/>
+	<ellipse cx="960" cy="480" rx="900" ry="330" fill="url(#glow)"/>
+	
+	<text x="960" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="64" fill="#ffffff">One key to connect and disconnect</text>
+	<text x="960" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="#b9c9ef">See your connection status and location at a glance.</text>
+	
+	<clipPath id="k6"><rect x="320" y="330" width="300" height="300" rx="42.00000000000001"/></clipPath>
+	<rect x="314" y="324" width="312" height="312" rx="48.00000000000001" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k6)"><rect x="320" y="330" width="300" height="300" fill="#000000"/><svg x="320" y="330" width="300" height="300" viewBox="0 0 144 144"><path d="M72 16 L104 27 V52 C104 72 91 86 72 94 C53 86 40 72 40 52 V27 Z" fill="none" stroke="#7d8799" stroke-width="5" stroke-linejoin="round"/><path d="M62.5 44 A15 15 0 1 0 81.5 44" fill="none" stroke="#9aa3b5" stroke-width="6" stroke-linecap="round"/><line x1="72" y1="36" x2="72" y2="55" stroke="#9aa3b5" stroke-width="6" stroke-linecap="round"/></svg></g>
+	<text x="470" y="565.3199999999999" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="39" fill="#ffffff" stroke="#000000" stroke-width="5.460000000000001" paint-order="stroke">Not</text><text x="470" y="609" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="39" fill="#ffffff" stroke="#000000" stroke-width="5.460000000000001" paint-order="stroke">Connected</text>
+	<text x="470" y="710" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="38" fill="#cfe0ff">Disconnected</text>
+	<path d="M681 480 H745 M723 458 L747 480 L723 502" fill="none" stroke="#4687ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+	<clipPath id="k7"><rect x="810" y="330" width="300" height="300" rx="42.00000000000001"/></clipPath>
+	<rect x="804" y="324" width="312" height="312" rx="48.00000000000001" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k7)"><rect x="810" y="330" width="300" height="300" fill="#000000"/><svg x="810" y="330" width="300" height="300" viewBox="0 0 144 144"><defs><linearGradient id="g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84d"/><stop offset="1" stop-color="#f2b705"/></linearGradient></defs><rect width="144" height="144" fill="#2b2406"/><path d="M72 16 L104 27 V52 C104 72 91 86 72 94 C53 86 40 72 40 52 V27 Z" fill="url(#g7)" stroke="#ffe98a" stroke-width="3" stroke-linejoin="round"/><path d="M62.5 44 A15 15 0 1 0 81.5 44" fill="none" stroke="#3a2e00" stroke-width="6" stroke-linecap="round"/><line x1="72" y1="36" x2="72" y2="55" stroke="#3a2e00" stroke-width="6" stroke-linecap="round"/></svg></g>
+	<text x="960" y="609" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="39" fill="#ffffff" stroke="#000000" stroke-width="5.460000000000001" paint-order="stroke">Connecting…</text>
+	<text x="960" y="710" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="38" fill="#cfe0ff">Connecting</text>
+	<path d="M1171 480 H1235 M1213 458 L1237 480 L1213 502" fill="none" stroke="#4687ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+	<clipPath id="k8"><rect x="1300" y="330" width="300" height="300" rx="42.00000000000001"/></clipPath>
+	<rect x="1294" y="324" width="312" height="312" rx="48.00000000000001" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k8)"><rect x="1300" y="330" width="300" height="300" fill="#000000"/><svg x="1300" y="330" width="300" height="300" viewBox="0 0 144 144"><defs><linearGradient id="g8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a9eff"/><stop offset="1" stop-color="#4687ff"/></linearGradient></defs><rect width="144" height="144" fill="#0c1a3a"/><path d="M72 16 L104 27 V52 C104 72 91 86 72 94 C53 86 40 72 40 52 V27 Z" fill="url(#g8)" stroke="#a9c6ff" stroke-width="3" stroke-linejoin="round"/><path d="M62.5 44 A15 15 0 1 0 81.5 44" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/><line x1="72" y1="36" x2="72" y2="55" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/></svg></g>
+	<text x="1450" y="565.3199999999999" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="39" fill="#ffffff" stroke="#000000" stroke-width="5.460000000000001" paint-order="stroke">Tel Aviv</text><text x="1450" y="609" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="39" fill="#ffffff" stroke="#000000" stroke-width="5.460000000000001" paint-order="stroke">Israel</text>
+	<text x="1450" y="710" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="38" fill="#cfe0ff">Connected</text>
+	
+</svg>

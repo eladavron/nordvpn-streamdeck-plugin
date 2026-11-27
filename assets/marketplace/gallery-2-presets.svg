@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="960" viewBox="0 0 1920 960">
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1430"/><stop offset="1" stop-color="#132c66"/></linearGradient>
+		<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4687ff" stop-opacity="0.3"/><stop offset="1" stop-color="#4687ff" stop-opacity="0"/></radialGradient>
+	</defs>
+	<rect width="1920" height="960" fill="url(#bg)"/>
+	<ellipse cx="1339" cy="579" rx="560" ry="420" fill="url(#glow)"/>
+	
+	<text x="960" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="64" fill="#ffffff">Jump to preset countries and cities</text>
+	<text x="960" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="#b9c9ef">The active location lights up, so your presets double as a status display.</text>
+	
+	<circle cx="360" cy="375" r="34" fill="#4687ff"/>
+	<text x="360" y="389" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="38" fill="#ffffff">1</text>
+	<text x="420" y="389" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="40" fill="#cfe0ff">Connected to London</text>
+	
+	<clipPath id="k9"><rect x="1040" y="290" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1034" y="284" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k9)"><rect x="1040" y="290" width="170" height="170" fill="#000000"/><svg x="1040" y="290" width="170" height="170" viewBox="0 0 144 144"><defs><linearGradient id="g9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a9eff"/><stop offset="1" stop-color="#4687ff"/></linearGradient></defs><rect width="144" height="144" fill="#0c1a3a"/><path d="M72 16 L104 27 V52 C104 72 91 86 72 94 C53 86 40 72 40 52 V27 Z" fill="url(#g9)" stroke="#a9c6ff" stroke-width="3" stroke-linejoin="round"/><path d="M62.5 44 A15 15 0 1 0 81.5 44" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/><line x1="72" y1="36" x2="72" y2="55" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/></svg></g>
+	<text x="1125" y="423.46000000000004" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">London</text><text x="1125" y="448.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">GB</text>
+	<clipPath id="k10"><rect x="1254" y="290" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1248" y="284" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k10)"><rect x="1254" y="290" width="170" height="170" fill="#000000"/><svg x="1254" y="290" width="170" height="170" viewBox="0 0 144 144"><defs><linearGradient id="g10" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a9eff"/><stop offset="1" stop-color="#4687ff"/></linearGradient></defs><rect width="144" height="144" fill="#0c1a3a"/><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="url(#g10)" stroke="#a9c6ff" stroke-width="3" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="#ffffff"/></svg></g>
+	<text x="1339" y="448.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">London</text>
+	<clipPath id="k11"><rect x="1468" y="290" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1462" y="284" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k11)"><rect x="1468" y="290" width="170" height="170" fill="#000000"/><svg x="1468" y="290" width="170" height="170" viewBox="0 0 144 144"><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="none" stroke="#7d8799" stroke-width="5" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="none" stroke="#9aa3b5" stroke-width="5"/></svg></g>
+	<text x="1553" y="448.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">Japan</text>
+	
+	<circle cx="360" cy="579" r="34" fill="#4687ff"/>
+	<text x="360" y="593" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="38" fill="#ffffff">2</text>
+	<text x="420" y="593" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="40" fill="#cfe0ff">Press the Japan preset</text>
+	
+	<clipPath id="k12"><rect x="1040" y="494" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1034" y="488" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k12)"><rect x="1040" y="494" width="170" height="170" fill="#000000"/><svg x="1040" y="494" width="170" height="170" viewBox="0 0 144 144"><defs><linearGradient id="g12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84d"/><stop offset="1" stop-color="#f2b705"/></linearGradient></defs><rect width="144" height="144" fill="#2b2406"/><path d="M72 16 L104 27 V52 C104 72 91 86 72 94 C53 86 40 72 40 52 V27 Z" fill="url(#g12)" stroke="#ffe98a" stroke-width="3" stroke-linejoin="round"/><path d="M62.5 44 A15 15 0 1 0 81.5 44" fill="none" stroke="#3a2e00" stroke-width="6" stroke-linecap="round"/><line x1="72" y1="36" x2="72" y2="55" stroke="#3a2e00" stroke-width="6" stroke-linecap="round"/></svg></g>
+	<text x="1125" y="652.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">Connecting…</text>
+	<clipPath id="k13"><rect x="1254" y="494" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1248" y="488" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k13)"><rect x="1254" y="494" width="170" height="170" fill="#000000"/><svg x="1254" y="494" width="170" height="170" viewBox="0 0 144 144"><defs><linearGradient id="g13" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a9eff"/><stop offset="1" stop-color="#4687ff"/></linearGradient></defs><rect width="144" height="144" fill="#0c1a3a"/><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="url(#g13)" stroke="#a9c6ff" stroke-width="3" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="#ffffff"/></svg></g>
+	<text x="1339" y="652.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">London</text>
+	<clipPath id="k14"><rect x="1468" y="494" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1462" y="488" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k14)"><rect x="1468" y="494" width="170" height="170" fill="#000000"/><svg x="1468" y="494" width="170" height="170" viewBox="0 0 144 144"><defs><linearGradient id="g14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84d"/><stop offset="1" stop-color="#f2b705"/></linearGradient></defs><rect width="144" height="144" fill="#2b2406"/><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="url(#g14)" stroke="#ffe98a" stroke-width="3" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="#3a2e00"/></svg></g>
+	<text x="1553" y="652.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">Connecting…</text>
+	<rect x="1452" y="478" width="202" height="202" rx="39.8" fill="none" stroke="#ffd84d" stroke-width="5" stroke-dasharray="14 10"/>
+	<circle cx="360" cy="783" r="34" fill="#4687ff"/>
+	<text x="360" y="797" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="38" fill="#ffffff">3</text>
+	<text x="420" y="797" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="40" fill="#cfe0ff">Connected to Japan</text>
+	
+	<clipPath id="k15"><rect x="1040" y="698" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1034" y="692" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k15)"><rect x="1040" y="698" width="170" height="170" fill="#000000"/><svg x="1040" y="698" width="170" height="170" viewBox="0 0 144 144"><defs><linearGradient id="g15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a9eff"/><stop offset="1" stop-color="#4687ff"/></linearGradient></defs><rect width="144" height="144" fill="#0c1a3a"/><path d="M72 16 L104 27 V52 C104 72 91 86 72 94 C53 86 40 72 40 52 V27 Z" fill="url(#g15)" stroke="#a9c6ff" stroke-width="3" stroke-linejoin="round"/><path d="M62.5 44 A15 15 0 1 0 81.5 44" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/><line x1="72" y1="36" x2="72" y2="55" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/></svg></g>
+	<text x="1125" y="831.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">Tokyo</text><text x="1125" y="856.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">JP</text>
+	<clipPath id="k16"><rect x="1254" y="698" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1248" y="692" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k16)"><rect x="1254" y="698" width="170" height="170" fill="#000000"/><svg x="1254" y="698" width="170" height="170" viewBox="0 0 144 144"><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="none" stroke="#7d8799" stroke-width="5" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="none" stroke="#9aa3b5" stroke-width="5"/></svg></g>
+	<text x="1339" y="856.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">London</text>
+	<clipPath id="k17"><rect x="1468" y="698" width="170" height="170" rx="23.8"/></clipPath>
+	<rect x="1462" y="692" width="182" height="182" rx="29.8" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k17)"><rect x="1468" y="698" width="170" height="170" fill="#000000"/><svg x="1468" y="698" width="170" height="170" viewBox="0 0 144 144"><defs><linearGradient id="g17" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a9eff"/><stop offset="1" stop-color="#4687ff"/></linearGradient></defs><rect width="144" height="144" fill="#0c1a3a"/><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="url(#g17)" stroke="#a9c6ff" stroke-width="3" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="#ffffff"/></svg></g>
+	<text x="1553" y="856.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff" stroke="#000000" stroke-width="3.08" paint-order="stroke">Japan</text>
+	
+	<g font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#9fb3de" text-anchor="middle">
+		<text x="1125" y="918">Toggle</text>
+		<text x="1339" y="918">London preset</text>
+		<text x="1553" y="918">Japan preset</text>
+	</g>
+</svg>

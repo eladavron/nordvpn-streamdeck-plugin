@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="960" viewBox="0 0 1920 960">
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1430"/><stop offset="1" stop-color="#132c66"/></linearGradient>
+		<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4687ff" stop-opacity="0.35"/><stop offset="1" stop-color="#4687ff" stop-opacity="0"/></radialGradient>
+		<linearGradient id="logoBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4687ff"/><stop offset="1" stop-color="#1b3f9e"/></linearGradient>
+	</defs>
+	<rect width="1920" height="960" fill="url(#bg)"/>
+	<ellipse cx="1445" cy="480" rx="620" ry="460" fill="url(#glow)"/>
+	<g transform="translate(130 190) scale(0.62)"><rect width="256" height="256" rx="56" fill="url(#logoBg)"/>
+	<path d="M128 40 L190 62 V114 C190 158 164 190 128 210 C92 190 66 158 66 114 V62 Z" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-width="12" stroke-linejoin="round"/>
+	<path d="M109 99 A28 28 0 1 0 147 99" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+	<line x1="128" y1="82" x2="128" y2="118" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/></g>
+	<text x="130" y="470" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="78" fill="#ffffff">NordVPN Commander</text>
+	<text font-family="Segoe UI, Arial, sans-serif" font-size="40" fill="#b9c9ef">
+		<tspan x="132" y="550">Connect, disconnect and switch</tspan>
+		<tspan x="132" y="606">VPN locations from your Stream Deck.</tspan>
+	</text>
+	<g font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="600">
+		<rect x="130" y="680" width="236" height="64" rx="32" fill="#4687ff" fill-opacity="0.18" stroke="#4687ff" stroke-width="2"/>
+		<text x="248" y="723" text-anchor="middle" fill="#cfe0ff">Live status</text>
+		<rect x="386" y="680" width="300" height="64" rx="32" fill="#4687ff" fill-opacity="0.18" stroke="#4687ff" stroke-width="2"/>
+		<text x="536" y="723" text-anchor="middle" fill="#cfe0ff">Country &amp; city</text>
+		<rect x="706" y="680" width="200" height="64" rx="32" fill="#4687ff" fill-opacity="0.18" stroke="#4687ff" stroke-width="2"/>
+		<text x="806" y="723" text-anchor="middle" fill="#cfe0ff">Presets</text>
+	</g>
+	<text x="130" y="880" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#9fb3de">Unofficial plugin. Not affiliated with or endorsed by NordVPN or Nord Security.</text>
+	
+	<clipPath id="k0"><rect x="1090" y="250" width="210" height="210" rx="29.400000000000002"/></clipPath>
+	<rect x="1084" y="244" width="222" height="222" rx="35.400000000000006" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k0)"><rect x="1090" y="250" width="210" height="210" fill="#000000"/><svg x="1090" y="250" width="210" height="210" viewBox="0 0 144 144"><defs><linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a9eff"/><stop offset="1" stop-color="#4687ff"/></linearGradient></defs><rect width="144" height="144" fill="#0c1a3a"/><path d="M72 16 L104 27 V52 C104 72 91 86 72 94 C53 86 40 72 40 52 V27 Z" fill="url(#g0)" stroke="#a9c6ff" stroke-width="3" stroke-linejoin="round"/><path d="M62.5 44 A15 15 0 1 0 81.5 44" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/><line x1="72" y1="36" x2="72" y2="55" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/></svg></g>
+	<text x="1195" y="415.06" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27" fill="#ffffff" stroke="#000000" stroke-width="3.7800000000000002" paint-order="stroke">London</text><text x="1195" y="445.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27" fill="#ffffff" stroke="#000000" stroke-width="3.7800000000000002" paint-order="stroke">GB</text>
+	<clipPath id="k1"><rect x="1340" y="250" width="210" height="210" rx="29.400000000000002"/></clipPath>
+	<rect x="1334" y="244" width="222" height="222" rx="35.400000000000006" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k1)"><rect x="1340" y="250" width="210" height="210" fill="#000000"/><svg x="1340" y="250" width="210" height="210" viewBox="0 0 144 144"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a9eff"/><stop offset="1" stop-color="#4687ff"/></linearGradient></defs><rect width="144" height="144" fill="#0c1a3a"/><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="url(#g1)" stroke="#a9c6ff" stroke-width="3" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="#ffffff"/></svg></g>
+	<text x="1445" y="445.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27" fill="#ffffff" stroke="#000000" stroke-width="3.7800000000000002" paint-order="stroke">London</text>
+	<clipPath id="k2"><rect x="1590" y="250" width="210" height="210" rx="29.400000000000002"/></clipPath>
+	<rect x="1584" y="244" width="222" height="222" rx="35.400000000000006" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k2)"><rect x="1590" y="250" width="210" height="210" fill="#000000"/><svg x="1590" y="250" width="210" height="210" viewBox="0 0 144 144"><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="none" stroke="#7d8799" stroke-width="5" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="none" stroke="#9aa3b5" stroke-width="5"/></svg></g>
+	<text x="1695" y="445.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27" fill="#ffffff" stroke="#000000" stroke-width="3.7800000000000002" paint-order="stroke">Israel</text>
+	<clipPath id="k3"><rect x="1090" y="500" width="210" height="210" rx="29.400000000000002"/></clipPath>
+	<rect x="1084" y="494" width="222" height="222" rx="35.400000000000006" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k3)"><rect x="1090" y="500" width="210" height="210" fill="#000000"/><svg x="1090" y="500" width="210" height="210" viewBox="0 0 144 144"><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="none" stroke="#7d8799" stroke-width="5" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="none" stroke="#9aa3b5" stroke-width="5"/></svg></g>
+	<text x="1195" y="695.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27" fill="#ffffff" stroke="#000000" stroke-width="3.7800000000000002" paint-order="stroke">New York</text>
+	<clipPath id="k4"><rect x="1340" y="500" width="210" height="210" rx="29.400000000000002"/></clipPath>
+	<rect x="1334" y="494" width="222" height="222" rx="35.400000000000006" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k4)"><rect x="1340" y="500" width="210" height="210" fill="#000000"/><svg x="1340" y="500" width="210" height="210" viewBox="0 0 144 144"><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="none" stroke="#7d8799" stroke-width="5" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="none" stroke="#9aa3b5" stroke-width="5"/></svg></g>
+	<text x="1445" y="695.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27" fill="#ffffff" stroke="#000000" stroke-width="3.7800000000000002" paint-order="stroke">Germany</text>
+	<clipPath id="k5"><rect x="1590" y="500" width="210" height="210" rx="29.400000000000002"/></clipPath>
+	<rect x="1584" y="494" width="222" height="222" rx="35.400000000000006" fill="#05070d" stroke="#2b3a5c" stroke-width="2"/>
+	<g clip-path="url(#k5)"><rect x="1590" y="500" width="210" height="210" fill="#000000"/><svg x="1590" y="500" width="210" height="210" viewBox="0 0 144 144"><path d="M72 14 C55 14 43 27 43 43 C43 64 72 92 72 92 C72 92 101 64 101 43 C101 27 89 14 72 14 Z" fill="none" stroke="#7d8799" stroke-width="5" stroke-linejoin="round"/><circle cx="72" cy="43" r="11" fill="none" stroke="#9aa3b5" stroke-width="5"/></svg></g>
+	<text x="1695" y="695.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27" fill="#ffffff" stroke="#000000" stroke-width="3.7800000000000002" paint-order="stroke">Japan</text>
+</svg>
