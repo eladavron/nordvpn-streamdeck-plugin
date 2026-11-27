@@ -59,3 +59,5 @@ Logs are written to `com.eladavron.nordvpn.sdPlugin/logs`.
 ## Disclaimer
 
 This is an unofficial plugin and is not affiliated with or endorsed by NordVPN or Nord Security.
+
+This plugin was written with the help of AI (GitHub Copilot).
