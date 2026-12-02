@@ -1,6 +1,9 @@
 # NordVPN Commander for Stream Deck
 
-Control the NordVPN Windows app from your Stream Deck.
+<a href="https://marketplace.elgato.com/product/nordvpn-commander-93e1b5e1-5cfa-40c8-990b-6abbe2645197"><img align="right" src="https://docs.elgato.com/ctfassets/4k4j7vcWz5dgUyMPc8aZG-0b4210d621cf1f69b22002c0d2cf88fc.svg"><a/>
+
+Control the NordVPN Windows app from your Stream Deck.  
+Now available on the [StreamDeck Marketplace](https://marketplace.elgato.com/product/nordvpn-commander-93e1b5e1-5cfa-40c8-990b-6abbe2645197).
 
 ## Features
 
